@@ -1,5 +1,3 @@
-"use strict";
-
 const addInterest = function (balances) {
   return balances.map((balance) => balance * 1.05);
 };
