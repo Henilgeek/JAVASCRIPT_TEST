@@ -1,4 +1,3 @@
-"use strict";
 class Customer {
     name;
     customerId;
