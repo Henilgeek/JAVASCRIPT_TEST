@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Deposit name:
+    <input type="text" id =" desposit name"><br>
+    Amount:
+    <input type="text" id ="amount"><br>
+    Tenure:
+    <input type="text" id ="tenure"><br>
+    <button type = "submit" id = "b1">Submit</button>
+    <script>
+            const b1 = document.getElementById("b1");
+            b1.addEventListener("click",() =>{
+            const name = document.getElementById("deposit name").value;
+            const nameReg =/^[A-Za-z]+$/;
+            const amount = document.getElementById("amount").value;
+            const amountReg = /^\d+(\.\d{1,2})?$/;
+            const tenure = document.getElementById("tenure").value;
+            const tenureReg = /^\d+$/;
+            if (!nameReg.test(name)){
+                alert("Enter a valid name");
+            }else if(!amountReg.test(amount)) {
+                alert("Enter a valid amount");
+            } else if(!tenureReg.test(tenure)){
+              alert("Enter a valid tenure");
+            } else {
+             alert("Every thing is valid");
+            }
+             const data =[
+                name,
+                amount,
+                tenure 
+                
+             ]
+            localStorage.setItem('deposite',JSON.stringify(data));
+            alert ('deposited');
+            });
+    </script>
+</body>
+</html>

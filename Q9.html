@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Banking Login</h3>
+
+    <form>
+        <label for="accountNumber">Account Number:</label>
+        <input type="text" id="accountNumber" required>
+        <br><br>
+
+        <label for="pin">PIN:</label>
+        <input type="password" id="pin" required>
+        <button type="button" id="togglePin">Show PIN</button>
+        <br>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <script>
+        const pinInput = document.getElementById("pin");
+        const togglePinButton = document.getElementById("togglePin");
+
+        togglePinButton.addEventListener("click", () => {
+            const pinIsHidden = pinInput.type === "password";
+            pinInput.type = pinIsHidden ? "text" : "password";
+            togglePinButton.textContent = pinIsHidden ? "Hide PIN" : "Show PIN";
+        });
+    </script>
+</body>
+</html>
