@@ -1,4 +1,3 @@
-"use strict";
 class Bank {
     static totalAccounts = 0;
     accountlist;
