@@ -1,5 +1,3 @@
-"use strict";
-
 function getTotalBranchBalance(accounts) {
   return accounts.reduce((total, account) => total + account.balance, 0);
 }
